@@ -279,7 +279,6 @@
     (ok true)
   )
 )
-
 ;; Cancel expired payment
 (define-public (cancel-expired-payment (payment-id uint))
   (let

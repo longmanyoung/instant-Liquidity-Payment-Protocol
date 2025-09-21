@@ -200,7 +200,6 @@
     (ok amount)
   )
 )
-
 ;; Create instant payment
 (define-public (create-instant-payment (recipient principal) (token principal) (amount uint))
   (let

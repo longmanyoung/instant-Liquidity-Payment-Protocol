@@ -99,7 +99,6 @@
 )
 
 ;; Public Functions
-
 ;; Initialize liquidity pool for a token
 (define-public (create-liquidity-pool (token principal))
   (begin

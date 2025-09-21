@@ -84,7 +84,6 @@
     (+ (* (len (unwrap-panic (to-consensus-buff? sender))) u1000000) new-count)
   )
 )
-
 ;; Find available liquidity provider
 (define-private (find-liquidity-provider (token principal) (required-amount uint))
   (let

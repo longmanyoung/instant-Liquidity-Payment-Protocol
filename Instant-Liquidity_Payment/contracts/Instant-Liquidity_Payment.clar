@@ -148,7 +148,6 @@
                            (get provider-count pool-data))
       })
     )
-    
     ;; Update provider data
     (map-set liquidity-providers
       { provider: tx-sender, token: token }

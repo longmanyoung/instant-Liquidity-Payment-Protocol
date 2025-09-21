@@ -160,7 +160,6 @@
     (ok amount)
   )
 )
-
 ;; Remove liquidity from pool
 (define-public (remove-liquidity (token principal) (amount uint))
   (let

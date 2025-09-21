@@ -240,7 +240,6 @@
     (ok payment-id)
   )
 )
-
 ;; Execute instant payment
 (define-public (execute-payment (payment-id uint))
   (let

@@ -352,7 +352,6 @@
     (ok true)
   )
 )
-
 ;; Update payment timeout
 (define-public (set-payment-timeout (new-timeout uint))
   (begin
